@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>拾光集</title>
+  <link>https://67lxy.github.io/my-blog/</link>
+  <description>一个关于代码、设计与日常的极简博客。</description>
+  <language>zh-CN</language>
+  <lastBuildDate>Tue, 08 Dec 2026 03:23:17 GMT</lastBuildDate>
+  <item>
+    <title>从零开始写博客</title>
+    <link>https://67lxy.github.io/my-blog/post-hello-world.html</link>
+    <guid>https://67lxy.github.io/my-blog/post-hello-world.html</guid>
+    <pubDate>Fri, 27 Nov 2026 16:00:00 GMT</pubDate>
+    <description>为什么在信息过载的年代，还要自己做一个博客？以及这个站点背后的取舍。</description>
+  </item>
+  <item>
+    <title>写代码时的「最小阻力路径」</title>
+    <link>https://67lxy.github.io/my-blog/post-least-path.html</link>
+    <guid>https://67lxy.github.io/my-blog/post-least-path.html</guid>
+    <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
+    <description>好代码往往不是最聪明的那个方案，而是下一个人不需要问问题的那个方案。</description>
+  </item>
+  <item>
+    <title>界面里的留白，其实是一种语气</title>
+    <link>https://67lxy.github.io/my-blog/post-typography.html</link>
+    <guid>https://67lxy.github.io/my-blog/post-typography.html</guid>
+    <pubDate>Mon, 09 Nov 2026 16:00:00 GMT</pubDate>
+    <description>间距、字号、灰度——这些看不见的参数，决定了界面在用什么口吻和你说话。</description>
+  </item>
+  <item>
+    <title>慢一点的早晨</title>
+    <link>https://67lxy.github.io/my-blog/post-slow-morning.html</link>
+    <guid>https://67lxy.github.io/my-blog/post-slow-morning.html</guid>
+    <pubDate>Thu, 29 Oct 2026 16:00:00 GMT</pubDate>
+    <description>关掉通知之后，一天长出了两个小时。</description>
+  </item>
+</channel>
+</rss>
